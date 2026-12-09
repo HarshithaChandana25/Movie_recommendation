@@ -1,0 +1,4 @@
+run_name,status,param_dataset_size,param_max_features,param_ngram_range,param_similarity_metric,param_top_n,param_vectorizer,metric_catalog_coverage,metric_evaluation_time_seconds,metric_intra_list_diversity,metric_mean_recommendation_similarity
+unigrams_and_bigrams,3,12,1000,"(1, 2)",Cosine Similarity,5,TF-IDF,1796828042956,1796828042956,1796828042956,1796828042956
+top_3_recommendations,3,12,1500,"(1, 2)",Cosine Similarity,3,TF-IDF,1796828043065,1796828043065,1796828043065,1796828043065
+baseline_unigrams,3,12,500,"(1, 1)",Cosine Similarity,5,TF-IDF,1796828042850,1796828042850,1796828042850,1796828042850

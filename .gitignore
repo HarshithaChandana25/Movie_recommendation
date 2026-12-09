@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MLflow local tracking data (keep locally; share screenshots/exported results if needed)
+mlruns/
+.mlflow/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
