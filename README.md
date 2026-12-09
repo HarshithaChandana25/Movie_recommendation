@@ -1,4 +1,4 @@
-# Movie Recommendation System – Member 3
+
 
 This starter project demonstrates MLflow experiment tracking and evaluation
 for a content-based movie recommender using TF-IDF and cosine similarity.
